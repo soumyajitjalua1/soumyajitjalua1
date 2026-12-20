@@ -2,7 +2,7 @@
 
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/>
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A5C8FD"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0F1730"/><stop offset="1" stop-color="#0A0F1F"/>
@@ -21,28 +21,28 @@
   <rect x="1" y="1" width="1198" height="398" rx="22" fill="url(#card)" stroke="#1E2A47" stroke-width="2"/>
   <rect x="1" y="1" width="1198" height="398" rx="22" fill="url(#dots)"/>
 
-  <text x="48" y="62" class="m" font-size="14" fill="#22D3EE" letter-spacing="2">01</text>
+  <text x="48" y="62" class="m" font-size="14" fill="#60A5FA" letter-spacing="2">01</text>
   <text x="79.36" y="64" class="t" font-size="28" font-weight="700" fill="#F1F5F9">Research Focus</text>
   <text x="48" y="96" class="t" font-size="16" fill="#94A3B8">Reliable and efficient AI: large language models, reinforcement learning and the mathematics behind ML.</text>
   <rect x="48" y="114" width="72" height="4" rx="2" fill="url(#accent)"/>
     <rect x="48" y="150" width="262" height="210" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="70" y="172" width="44" height="44" rx="12" fill="#22D3EE" fill-opacity="0.14" stroke="#22D3EE" stroke-opacity="0.5"/>
-    <text x="92" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#22D3EE">01</text>
+    <rect x="70" y="172" width="44" height="44" rx="12" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="92" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#60A5FA">01</text>
     <text x="70" y="250" class="t" font-size="19" font-weight="700" fill="#F1F5F9">Hallucination Reduction</text>
     <text x="70" y="282" class="t" font-size="15" fill="#94A3B8">Cache-aware prompting and</text><text x="70" y="305" class="t" font-size="15" fill="#94A3B8">decoding strategies that keep</text><text x="70" y="328" class="t" font-size="15" fill="#94A3B8">LLM answers factual.</text>
     <rect x="328" y="150" width="262" height="210" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="350" y="172" width="44" height="44" rx="12" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.5"/>
-    <text x="372" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#818CF8">02</text>
+    <rect x="350" y="172" width="44" height="44" rx="12" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="372" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#60A5FA">02</text>
     <text x="350" y="250" class="t" font-size="19" font-weight="700" fill="#F1F5F9">Alignment with RL</text>
     <text x="350" y="282" class="t" font-size="15" fill="#94A3B8">Reinforcement learning so</text><text x="350" y="305" class="t" font-size="15" fill="#94A3B8">LLMs reason well without</text><text x="350" y="328" class="t" font-size="15" fill="#94A3B8">direct human feedback.</text>
     <rect x="608" y="150" width="262" height="210" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="630" y="172" width="44" height="44" rx="12" fill="#E879F9" fill-opacity="0.14" stroke="#E879F9" stroke-opacity="0.5"/>
-    <text x="652" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#E879F9">03</text>
+    <rect x="630" y="172" width="44" height="44" rx="12" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="652" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#60A5FA">03</text>
     <text x="630" y="250" class="t" font-size="19" font-weight="700" fill="#F1F5F9">Grounded Retrieval</text>
     <text x="630" y="282" class="t" font-size="15" fill="#94A3B8">Retrieval-augmented generation</text><text x="630" y="305" class="t" font-size="15" fill="#94A3B8">(RAG) that grounds answers</text><text x="630" y="328" class="t" font-size="15" fill="#94A3B8">in real documents.</text>
     <rect x="888" y="150" width="262" height="210" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="910" y="172" width="44" height="44" rx="12" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.5"/>
-    <text x="932" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#34D399">04</text>
+    <rect x="910" y="172" width="44" height="44" rx="12" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="932" y="200" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#60A5FA">04</text>
     <text x="910" y="250" class="t" font-size="19" font-weight="700" fill="#F1F5F9">Efficient Inference</text>
     <text x="910" y="282" class="t" font-size="15" fill="#94A3B8">Running models fast under</text><text x="910" y="305" class="t" font-size="15" fill="#94A3B8">tight memory and latency</text><text x="910" y="328" class="t" font-size="15" fill="#94A3B8">limits, down to edge devices.</text>
 </svg>

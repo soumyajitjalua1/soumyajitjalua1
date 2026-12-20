@@ -2,7 +2,7 @@
 
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/>
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A5C8FD"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0F1730"/><stop offset="1" stop-color="#0A0F1F"/>
@@ -21,32 +21,32 @@
   <rect x="1" y="1" width="1198" height="532" rx="22" fill="url(#card)" stroke="#1E2A47" stroke-width="2"/>
   <rect x="1" y="1" width="1198" height="532" rx="22" fill="url(#dots)"/>
 
-  <text x="48" y="62" class="m" font-size="14" fill="#22D3EE" letter-spacing="2">03</text>
+  <text x="48" y="62" class="m" font-size="14" fill="#60A5FA" letter-spacing="2">03</text>
   <text x="79.36" y="64" class="t" font-size="28" font-weight="700" fill="#F1F5F9">Publications &amp; Patents</text>
   <text x="48" y="96" class="t" font-size="16" fill="#94A3B8">Research that has been published, granted or is on the way.</text>
   <rect x="48" y="114" width="72" height="4" rx="2" fill="url(#accent)"/>
     <rect x="48" y="150" width="1104" height="78" rx="14" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="70" y="174" width="104" height="30" rx="15" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.5"/>
-    <text x="122" y="194" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#22D3EE" letter-spacing="1">PAPER</text>
+    <rect x="70" y="174" width="104" height="30" rx="15" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="122" y="194" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#60A5FA" letter-spacing="1">PAPER</text>
     <text x="198" y="184" class="t" font-size="17.5" font-weight="700" fill="#F1F5F9">Cache-Aware Prompting and Decoding Strategies for Reducing Hallucinations in LLMs</text>
     <text x="198" y="209" class="t" font-size="14.5" fill="#94A3B8">ICDAI (Scopus-indexed)  ·  Conference article  ·  first author</text>
-    <text x="1128" y="196" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#22D3EE">2026</text>
+    <text x="1128" y="196" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#60A5FA">2026</text>
     <rect x="48" y="242" width="1104" height="78" rx="14" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="70" y="266" width="104" height="30" rx="15" fill="#E879F9" fill-opacity="0.12" stroke="#E879F9" stroke-opacity="0.5"/>
-    <text x="122" y="286" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#E879F9" letter-spacing="1">PATENT</text>
+    <rect x="70" y="266" width="104" height="30" rx="15" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="122" y="286" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#60A5FA" letter-spacing="1">PATENT</text>
     <text x="198" y="276" class="t" font-size="17.5" font-weight="700" fill="#F1F5F9">An IoT-Based Medical Report Authentication Device</text>
     <text x="198" y="301" class="t" font-size="14.5" fill="#94A3B8">The Patent Office, Government of India  ·  No. 511258-001</text>
-    <text x="1128" y="288" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#E879F9">Granted Jul 2026</text>
+    <text x="1128" y="288" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#60A5FA">Granted Jul 2026</text>
     <rect x="48" y="334" width="1104" height="78" rx="14" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="70" y="358" width="104" height="30" rx="15" fill="#E879F9" fill-opacity="0.12" stroke="#E879F9" stroke-opacity="0.5"/>
-    <text x="122" y="378" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#E879F9" letter-spacing="1">PATENT</text>
+    <rect x="70" y="358" width="104" height="30" rx="15" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="122" y="378" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#60A5FA" letter-spacing="1">PATENT</text>
     <text x="198" y="368" class="t" font-size="17.5" font-weight="700" fill="#F1F5F9">A Smart Computer Device with Integrated Multimedia Security and Watermark Verification</text>
     <text x="198" y="393" class="t" font-size="14.5" fill="#94A3B8">United Kingdom patent  ·  App. No. 6529183</text>
-    <text x="1128" y="380" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#E879F9">Granted Jul 2026</text>
+    <text x="1128" y="380" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#60A5FA">Granted Jul 2026</text>
     <rect x="48" y="426" width="1104" height="78" rx="14" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="70" y="450" width="104" height="30" rx="15" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.5"/>
-    <text x="122" y="470" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#FBBF24" letter-spacing="1">IN PREP</text>
+    <rect x="70" y="450" width="104" height="30" rx="15" fill="#64748B" fill-opacity="0.12" stroke="#64748B" stroke-opacity="0.5"/>
+    <text x="122" y="470" text-anchor="middle" class="m" font-size="12.5" font-weight="700" fill="#64748B" letter-spacing="1">IN PREP</text>
     <text x="198" y="460" class="t" font-size="17.5" font-weight="700" fill="#F1F5F9">LLM Reasoning Without Direct Human Feedback</text>
     <text x="198" y="485" class="t" font-size="14.5" fill="#94A3B8">Working paper  ·  with Dr. Pabitra Pal</text>
-    <text x="1128" y="472" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#FBBF24">2026</text>
+    <text x="1128" y="472" text-anchor="end" class="t" font-size="14.5" font-weight="600" fill="#64748B">2026</text>
 </svg>

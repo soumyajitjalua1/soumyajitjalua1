@@ -2,7 +2,7 @@
 
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/>
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A5C8FD"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0F1730"/><stop offset="1" stop-color="#0A0F1F"/>
@@ -22,9 +22,9 @@
   <rect x="1" y="1" width="1198" height="228" rx="22" fill="url(#card)" stroke="#1E2A47" stroke-width="2"/>
   <rect x="1" y="1" width="1198" height="228" rx="22" fill="url(#dots)"/>
 
-  <circle cx="200" cy="200" r="160" fill="#818CF8" opacity="0.16" filter="url(#blur)" class="orb1"/>
-  <circle cx="1000" cy="40" r="150" fill="#E879F9" opacity="0.14" filter="url(#blur)" class="orb2"/>
+  <circle cx="200" cy="200" r="160" fill="#60A5FA" opacity="0.09" filter="url(#blur)" class="orb1"/>
+  <circle cx="1000" cy="40" r="150" fill="#60A5FA" opacity="0.09" filter="url(#blur)" class="orb2"/>
   <text x="600" y="98" text-anchor="middle" class="t" font-size="38" font-weight="800" fill="#F1F5F9">Let's build <tspan fill="url(#accent)">reliable AI</tspan> together.</text>
   <text x="600" y="140" text-anchor="middle" class="t" font-size="17" fill="#94A3B8">Open to research collaborations, guest lectures and applied AI projects.</text>
-  <text x="600" y="184" text-anchor="middle" class="m" font-size="15" fill="#22D3EE">soumyajitjalua@gmail.com</text>
+  <text x="600" y="184" text-anchor="middle" class="m" font-size="15" fill="#60A5FA">soumyajitjalua@gmail.com</text>
 </svg>

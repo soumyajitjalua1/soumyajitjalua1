@@ -2,7 +2,7 @@
 
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/>
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A5C8FD"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0F1730"/><stop offset="1" stop-color="#0A0F1F"/>
@@ -22,23 +22,23 @@
   <rect x="1" y="1" width="1198" height="174" rx="22" fill="url(#dots)"/>
 
     <rect x="33" y="24" width="270" height="128" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="33" y="24" width="4" height="128" rx="2" fill="#22D3EE"/>
-    <text x="59" y="72" class="t" font-size="34" font-weight="800" fill="#22D3EE">2</text>
+    <rect x="33" y="24" width="4" height="128" rx="2" fill="#60A5FA"/>
+    <text x="59" y="72" class="t" font-size="34" font-weight="800" fill="#60A5FA">2</text>
     <text x="59" y="104" class="t" font-size="16" font-weight="600" fill="#F1F5F9">Patents Granted</text>
     <text x="59" y="129" class="t" font-size="14" fill="#94A3B8">India  ·  United Kingdom</text>
     <rect x="321" y="24" width="270" height="128" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="321" y="24" width="4" height="128" rx="2" fill="#818CF8"/>
-    <text x="347" y="72" class="t" font-size="34" font-weight="800" fill="#818CF8">Scopus</text>
+    <rect x="321" y="24" width="4" height="128" rx="2" fill="#60A5FA"/>
+    <text x="347" y="72" class="t" font-size="34" font-weight="800" fill="#60A5FA">Scopus</text>
     <text x="347" y="104" class="t" font-size="16" font-weight="600" fill="#F1F5F9">Paper at ICDAI 2026</text>
     <text x="347" y="129" class="t" font-size="14" fill="#94A3B8">Hallucination reduction in LLMs</text>
     <rect x="609" y="24" width="270" height="128" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="609" y="24" width="4" height="128" rx="2" fill="#E879F9"/>
-    <text x="635" y="72" class="t" font-size="34" font-weight="800" fill="#E879F9">Best Paper</text>
+    <rect x="609" y="24" width="4" height="128" rx="2" fill="#60A5FA"/>
+    <text x="635" y="72" class="t" font-size="34" font-weight="800" fill="#60A5FA">Best Paper</text>
     <text x="635" y="104" class="t" font-size="16" font-weight="600" fill="#F1F5F9">Award</text>
     <text x="635" y="129" class="t" font-size="14" fill="#94A3B8">International conference</text>
     <rect x="897" y="24" width="270" height="128" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#1E2A47"/>
-    <rect x="897" y="24" width="4" height="128" rx="2" fill="#FBBF24"/>
-    <text x="923" y="72" class="t" font-size="34" font-weight="800" fill="#FBBF24">AIR 2741</text>
+    <rect x="897" y="24" width="4" height="128" rx="2" fill="#60A5FA"/>
+    <text x="923" y="72" class="t" font-size="34" font-weight="800" fill="#60A5FA">AIR 2741</text>
     <text x="923" y="104" class="t" font-size="16" font-weight="600" fill="#F1F5F9">IIT JAM 2023</text>
     <text x="923" y="129" class="t" font-size="14" fill="#94A3B8">out of 73,360 candidates</text>
 </svg>

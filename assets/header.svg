@@ -2,7 +2,7 @@
 
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/>
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#A5C8FD"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0F1730"/><stop offset="1" stop-color="#0A0F1F"/>
@@ -16,7 +16,7 @@
     .t{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;}
     .m{font-family:'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace;}
     
-    .edge{stroke:#818CF8;stroke-opacity:.22;stroke-width:1.5;stroke-dasharray:6 8;animation:flow 3s linear infinite;}
+    .edge{stroke:#60A5FA;stroke-opacity:.22;stroke-width:1.5;stroke-dasharray:6 8;animation:flow 3s linear infinite;}
     @keyframes flow{to{stroke-dashoffset:-56;}}
     .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite;}
     @keyframes pulse{0%,100%{opacity:.55;transform:scale(.8);}50%{opacity:1;transform:scale(1.15);}}
@@ -30,28 +30,28 @@
   <rect x="1" y="1" width="1198" height="438" rx="22" fill="url(#card)" stroke="#1E2A47" stroke-width="2"/>
   <rect x="1" y="1" width="1198" height="438" rx="22" fill="url(#dots)"/>
 
-  <circle cx="250" cy="90" r="160" fill="#818CF8" opacity="0.18" filter="url(#blur)" class="orb1"/>
-  <circle cx="980" cy="360" r="170" fill="#E879F9" opacity="0.14" filter="url(#blur)" class="orb2"/>
-  <circle cx="700" cy="60" r="120" fill="#22D3EE" opacity="0.12" filter="url(#blur)" class="orb1"/>
+  <circle cx="250" cy="90" r="160" fill="#60A5FA" opacity="0.09" filter="url(#blur)" class="orb1"/>
+  <circle cx="980" cy="360" r="170" fill="#60A5FA" opacity="0.09" filter="url(#blur)" class="orb2"/>
+  <circle cx="700" cy="60" r="120" fill="#60A5FA" opacity="0.09" filter="url(#blur)" class="orb1"/>
   <g><line x1="880" y1="150" x2="990" y2="110" class="edge" style="animation-delay:0s"/><line x1="880" y1="150" x2="990" y2="190" class="edge" style="animation-delay:0.4s"/><line x1="880" y1="150" x2="990" y2="270" class="edge" style="animation-delay:0.8s"/><line x1="880" y1="150" x2="990" y2="350" class="edge" style="animation-delay:1.2000000000000002s"/><line x1="880" y1="230" x2="990" y2="110" class="edge" style="animation-delay:1.6s"/><line x1="880" y1="230" x2="990" y2="190" class="edge" style="animation-delay:2s"/><line x1="880" y1="230" x2="990" y2="270" class="edge" style="animation-delay:2.4000000000000004s"/><line x1="880" y1="230" x2="990" y2="350" class="edge" style="animation-delay:0s"/><line x1="880" y1="310" x2="990" y2="110" class="edge" style="animation-delay:0.4s"/><line x1="880" y1="310" x2="990" y2="190" class="edge" style="animation-delay:0.8s"/><line x1="880" y1="310" x2="990" y2="270" class="edge" style="animation-delay:1.2000000000000002s"/><line x1="880" y1="310" x2="990" y2="350" class="edge" style="animation-delay:1.6s"/><line x1="990" y1="110" x2="1100" y2="170" class="edge" style="animation-delay:2s"/><line x1="990" y1="110" x2="1100" y2="290" class="edge" style="animation-delay:2.4000000000000004s"/><line x1="990" y1="190" x2="1100" y2="170" class="edge" style="animation-delay:0s"/><line x1="990" y1="190" x2="1100" y2="290" class="edge" style="animation-delay:0.4s"/><line x1="990" y1="270" x2="1100" y2="170" class="edge" style="animation-delay:0.8s"/><line x1="990" y1="270" x2="1100" y2="290" class="edge" style="animation-delay:1.2000000000000002s"/><line x1="990" y1="350" x2="1100" y2="170" class="edge" style="animation-delay:1.6s"/><line x1="990" y1="350" x2="1100" y2="290" class="edge" style="animation-delay:2s"/></g><g><circle cx="880" cy="150" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="880" cy="150" r="6" fill="#22D3EE" class="pulse" style="animation-delay:0.00s"/><circle cx="880" cy="230" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="880" cy="230" r="6" fill="#818CF8" class="pulse" style="animation-delay:0.35s"/><circle cx="880" cy="310" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="880" cy="310" r="6" fill="#E879F9" class="pulse" style="animation-delay:0.70s"/><circle cx="990" cy="110" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="990" cy="110" r="6" fill="#22D3EE" class="pulse" style="animation-delay:1.05s"/><circle cx="990" cy="190" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="990" cy="190" r="6" fill="#818CF8" class="pulse" style="animation-delay:1.40s"/><circle cx="990" cy="270" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="990" cy="270" r="6" fill="#E879F9" class="pulse" style="animation-delay:1.75s"/><circle cx="990" cy="350" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="990" cy="350" r="6" fill="#22D3EE" class="pulse" style="animation-delay:2.10s"/><circle cx="1100" cy="170" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="1100" cy="170" r="6" fill="#818CF8" class="pulse" style="animation-delay:2.45s"/><circle cx="1100" cy="290" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
-      <circle cx="1100" cy="290" r="6" fill="#E879F9" class="pulse" style="animation-delay:2.80s"/></g>
-  <text x="64" y="92" class="m" font-size="16" fill="#22D3EE">~/soumyajit $ whoami<tspan class="cursor">▌</tspan></text>
+      <circle cx="880" cy="150" r="6" fill="#60A5FA" class="pulse" style="animation-delay:0.00s"/><circle cx="880" cy="230" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="880" cy="230" r="6" fill="#60A5FA" class="pulse" style="animation-delay:0.35s"/><circle cx="880" cy="310" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="880" cy="310" r="6" fill="#60A5FA" class="pulse" style="animation-delay:0.70s"/><circle cx="990" cy="110" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="990" cy="110" r="6" fill="#60A5FA" class="pulse" style="animation-delay:1.05s"/><circle cx="990" cy="190" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="990" cy="190" r="6" fill="#60A5FA" class="pulse" style="animation-delay:1.40s"/><circle cx="990" cy="270" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="990" cy="270" r="6" fill="#60A5FA" class="pulse" style="animation-delay:1.75s"/><circle cx="990" cy="350" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="990" cy="350" r="6" fill="#60A5FA" class="pulse" style="animation-delay:2.10s"/><circle cx="1100" cy="170" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="1100" cy="170" r="6" fill="#60A5FA" class="pulse" style="animation-delay:2.45s"/><circle cx="1100" cy="290" r="14" fill="#0A0F1F" stroke="url(#accent)" stroke-width="3"/>
+      <circle cx="1100" cy="290" r="6" fill="#60A5FA" class="pulse" style="animation-delay:2.80s"/></g>
+  <text x="64" y="92" class="m" font-size="16" fill="#60A5FA">~/soumyajit $ whoami<tspan class="cursor">▌</tspan></text>
   <text x="62" y="170" class="t" font-size="68" font-weight="800" fill="#F1F5F9" letter-spacing="-1">Soumyajit Jalua</text>
   <rect x="64" y="192" width="140" height="5" rx="2.5" fill="url(#accent)"/>
   <text x="64" y="240" class="t" font-size="25" font-weight="600" fill="url(#accent)">AI &amp; ML Researcher  ·  Assistant Professor (CSE)</text>
   <text x="64" y="284" class="t" font-size="18" fill="#94A3B8">I make large language models more reliable, grounded and efficient,</text>
   <text x="64" y="312" class="t" font-size="18" fill="#94A3B8">and I teach AI, ML and NLP to the next generation of engineers.</text>
-  <g><rect x="64" y="352" width="120.9" height="29" rx="14.5" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/>
-      <text x="124.5" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#22D3EE">LLM Reliability</text></g><g><rect x="196.92" y="352" width="52.9" height="29" rx="14.5" fill="#818CF8" fill-opacity="0.12" stroke="#818CF8" stroke-opacity="0.45"/>
-      <text x="223.4" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#818CF8">RAG</text></g><g><rect x="261.79999999999995" y="352" width="173.8" height="29" rx="14.5" fill="#E879F9" fill-opacity="0.12" stroke="#E879F9" stroke-opacity="0.45"/>
-      <text x="348.7" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#E879F9">Reinforcement Learning</text></g><g><rect x="447.64" y="352" width="95.2" height="29" rx="14.5" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/>
-      <text x="495.2" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#34D399">Agentic AI</text></g>
+  <g><rect x="64" y="352" width="120.9" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.04" stroke="#2A3A5E"/>
+      <text x="124.5" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#CBD5E1">LLM Reliability</text></g><g><rect x="196.92" y="352" width="52.9" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.04" stroke="#2A3A5E"/>
+      <text x="223.4" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#CBD5E1">RAG</text></g><g><rect x="261.79999999999995" y="352" width="173.8" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.04" stroke="#2A3A5E"/>
+      <text x="348.7" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#CBD5E1">Reinforcement Learning</text></g><g><rect x="447.64" y="352" width="95.2" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.04" stroke="#2A3A5E"/>
+      <text x="495.2" y="371" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#CBD5E1">Agentic AI</text></g>
 </svg>

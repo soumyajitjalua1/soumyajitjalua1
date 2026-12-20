@@ -8,8 +8,10 @@ const FONT = "'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, A
 const MONO = "'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace";
 const C = {
   bg: "#0A0F1F", bg2: "#0F1730", border: "#1E2A47", text: "#F1F5F9", muted: "#94A3B8", dim: "#64748B",
-  cyan: "#22D3EE", indigo: "#818CF8", pink: "#E879F9", green: "#34D399", amber: "#FBBF24",
+  accent: "#60A5FA", accent2: "#A5C8FD", soft: "#CBD5E1", pillLine: "#2A3A5E",
 };
+// One accent colour: every former colour maps to it.
+C.cyan = C.indigo = C.pink = C.green = C.amber = C.accent;
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 // Rough text width so pills and chips fit their labels.
@@ -28,7 +30,7 @@ function textWidth(s, size, mono = false) {
 const defs = (extra = "") => `
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="${C.cyan}"/><stop offset="0.5" stop-color="${C.indigo}"/><stop offset="1" stop-color="${C.pink}"/>
+      <stop offset="0" stop-color="${C.accent}"/><stop offset="1" stop-color="${C.accent2}"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="${C.bg2}"/><stop offset="1" stop-color="${C.bg}"/>
@@ -70,8 +72,8 @@ function pill(x, y, label, color = C.indigo, size = 13) {
   const w = textWidth(label, size) + 26;
   return {
     w,
-    s: `<g><rect x="${x}" y="${y}" width="${w.toFixed(1)}" height="${size + 15}" rx="${(size + 15) / 2}" fill="${color}" fill-opacity="0.12" stroke="${color}" stroke-opacity="0.45"/>
-      <text x="${(x + w / 2).toFixed(1)}" y="${y + size + 5}" text-anchor="middle" class="t" font-size="${size}" font-weight="600" fill="${color}">${esc(label)}</text></g>`,
+    s: `<g><rect x="${x}" y="${y}" width="${w.toFixed(1)}" height="${size + 15}" rx="${(size + 15) / 2}" fill="#ffffff" fill-opacity="0.04" stroke="${C.pillLine}"/>
+      <text x="${(x + w / 2).toFixed(1)}" y="${y + size + 5}" text-anchor="middle" class="t" font-size="${size}" font-weight="600" fill="${C.soft}">${esc(label)}</text></g>`,
   };
 }
 
@@ -109,9 +111,9 @@ function header() {
     const p = pill(cx, 352, l, c, 14); chips += p.s; cx += p.w + 12;
   }
   const body = `
-  <circle cx="250" cy="90" r="160" fill="${C.indigo}" opacity="0.18" filter="url(#blur)" class="orb1"/>
-  <circle cx="980" cy="360" r="170" fill="${C.pink}" opacity="0.14" filter="url(#blur)" class="orb2"/>
-  <circle cx="700" cy="60" r="120" fill="${C.cyan}" opacity="0.12" filter="url(#blur)" class="orb1"/>
+  <circle cx="250" cy="90" r="160" fill="${C.indigo}" opacity="0.09" filter="url(#blur)" class="orb1"/>
+  <circle cx="980" cy="360" r="170" fill="${C.pink}" opacity="0.09" filter="url(#blur)" class="orb2"/>
+  <circle cx="700" cy="60" r="120" fill="${C.cyan}" opacity="0.09" filter="url(#blur)" class="orb1"/>
   <g>${lines}</g><g>${nodes}</g>
   <text x="64" y="92" class="m" font-size="16" fill="${C.cyan}">~/soumyajit $ whoami<tspan class="cursor">▌</tspan></text>
   <text x="62" y="170" class="t" font-size="68" font-weight="800" fill="${C.text}" letter-spacing="-1">Soumyajit Jalua</text>
@@ -202,10 +204,10 @@ function journey() {
     <circle cx="${lx}" cy="${y}" r="3.5" fill="${col}"/>
     <text x="${lx + 34}" y="${y + 7}" class="t" font-size="21" font-weight="700" fill="${C.text}">${esc(role)}</text>
     ${now ? pill(lx + 46 + textWidth(role, 21), y - 11, "NOW", C.green, 11).s : ""}
-    <text x="${lx + 34}" y="${y + 33}" class="t" font-size="16" font-weight="600" fill="${col}">${esc(org)}</text>
+    <text x="${lx + 34}" y="${y + 33}" class="t" font-size="16" font-weight="600" fill="${C.soft}">${esc(org)}</text>
     <text x="${lx + 34}" y="${y + 57}" class="t" font-size="14.5" fill="${C.muted}">${esc(detail)}</text>`;
   });
-  const extraDefs = `<linearGradient id="vgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.cyan}"/><stop offset="0.5" stop-color="${C.indigo}"/><stop offset="1" stop-color="${C.amber}"/></linearGradient>`;
+  const extraDefs = `<linearGradient id="vgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.accent}"/><stop offset="1" stop-color="${C.pillLine}"/></linearGradient>`;
   const extraStyle = `.ring{transform-box:fill-box;transform-origin:center;animation:ring 2s ease-out infinite;}
     @keyframes ring{0%{transform:scale(.6);opacity:.6;}100%{transform:scale(1.8);opacity:0;}}`;
   return svg(W, H, body, extraDefs, extraStyle);
@@ -217,7 +219,7 @@ function publications() {
     ["PAPER", C.cyan, "Cache-Aware Prompting and Decoding Strategies for Reducing Hallucinations in LLMs", "ICDAI (Scopus-indexed)  ·  Conference article  ·  first author", "2026"],
     ["PATENT", C.pink, "An IoT-Based Medical Report Authentication Device", "The Patent Office, Government of India  ·  No. 511258-001", "Granted Jul 2026"],
     ["PATENT", C.pink, "A Smart Computer Device with Integrated Multimedia Security and Watermark Verification", "United Kingdom patent  ·  App. No. 6529183", "Granted Jul 2026"],
-    ["IN PREP", C.amber, "LLM Reasoning Without Direct Human Feedback", "Working paper  ·  with Dr. Pabitra Pal", "2026"],
+    ["IN PREP", C.dim, "LLM Reasoning Without Direct Human Feedback", "Working paper  ·  with Dr. Pabitra Pal", "2026"],
   ];
   const W = 1200, y0 = 150, step = 92, H = y0 + rows.length * step + 16;
   let body = sectionTitle("03", "Publications & Patents", "Research that has been published, granted or is on the way.");
@@ -249,7 +251,7 @@ function projectCard([, cat, title, desc, stack, col, cta]) {
   const ctaText = cta === "Live demo" ? "Live demo  →" : "View code  →";
   const body = `
   <g clip-path="url(#cardclip)"><rect x="0" y="0" width="${W}" height="7" fill="${col}"/></g>
-  <circle cx="${W - 60}" cy="60" r="90" fill="${col}" opacity="0.10" filter="url(#blur)"/>
+  <circle cx="${W - 60}" cy="60" r="90" fill="${col}" opacity="0.09" filter="url(#blur)"/>
   <text x="32" y="52" class="m" font-size="13" font-weight="700" fill="${col}" letter-spacing="2">${esc(cat)}</text>
   <text x="32" y="94" class="t" font-size="28" font-weight="800" fill="${C.text}">${esc(title)}</text>
   ${desc.map((l, j) => `<text x="32" y="${128 + j * 24}" class="t" font-size="15.5" fill="${C.muted}">${esc(l)}</text>`).join("")}
@@ -287,8 +289,8 @@ function projectsTitle() {
 function footer() {
   const W = 1200, H = 230;
   const body = `
-  <circle cx="200" cy="200" r="160" fill="${C.indigo}" opacity="0.16" filter="url(#blur)" class="orb1"/>
-  <circle cx="1000" cy="40" r="150" fill="${C.pink}" opacity="0.14" filter="url(#blur)" class="orb2"/>
+  <circle cx="200" cy="200" r="160" fill="${C.indigo}" opacity="0.09" filter="url(#blur)" class="orb1"/>
+  <circle cx="1000" cy="40" r="150" fill="${C.pink}" opacity="0.09" filter="url(#blur)" class="orb2"/>
   <text x="600" y="98" text-anchor="middle" class="t" font-size="38" font-weight="800" fill="${C.text}">Let's build <tspan fill="url(#accent)">reliable AI</tspan> together.</text>
   <text x="600" y="140" text-anchor="middle" class="t" font-size="17" fill="${C.muted}">Open to research collaborations, guest lectures and applied AI projects.</text>
   <text x="600" y="184" text-anchor="middle" class="m" font-size="15" fill="${C.cyan}">soumyajitjalua@gmail.com</text>`;

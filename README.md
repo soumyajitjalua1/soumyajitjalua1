@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <a href="https://soumyajit-jalua-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F1730?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/soumyajit-jalua-710514436/"><img src="https://img.shields.io/badge/LinkedIn-0F1730?style=for-the-badge&logo=linkedin&logoColor=818CF8" alt="LinkedIn"/></a>
-  <a href="https://orcid.org/0009-0009-6068-3433"><img src="https://img.shields.io/badge/ORCID-0F1730?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID"/></a>
-  <a href="https://soumyajit-jalua-portfolio.vercel.app/Soumyajit_Jalua_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0F1730?style=for-the-badge&logo=readdotcv&logoColor=E879F9" alt="Resume"/></a>
-  <a href="https://www.kaggle.com/soumyajitjalua"><img src="https://img.shields.io/badge/Kaggle-0F1730?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle"/></a>
-  <a href="https://leetcode.com/u/Soumyajitjalua1/"><img src="https://img.shields.io/badge/LeetCode-0F1730?style=for-the-badge&logo=leetcode&logoColor=FBBF24" alt="LeetCode"/></a>
-  <a href="mailto:soumyajitjalua@gmail.com"><img src="https://img.shields.io/badge/Email-0F1730?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email"/></a>
+  <a href="https://soumyajit-jalua-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F1730?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/soumyajit-jalua-710514436/"><img src="https://img.shields.io/badge/LinkedIn-0F1730?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/></a>
+  <a href="https://orcid.org/0009-0009-6068-3433"><img src="https://img.shields.io/badge/ORCID-0F1730?style=for-the-badge&logo=orcid&logoColor=60A5FA" alt="ORCID"/></a>
+  <a href="https://soumyajit-jalua-portfolio.vercel.app/Soumyajit_Jalua_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0F1730?style=for-the-badge&logo=readdotcv&logoColor=60A5FA" alt="Resume"/></a>
+  <a href="https://www.kaggle.com/soumyajitjalua"><img src="https://img.shields.io/badge/Kaggle-0F1730?style=for-the-badge&logo=kaggle&logoColor=60A5FA" alt="Kaggle"/></a>
+  <a href="https://leetcode.com/u/Soumyajitjalua1/"><img src="https://img.shields.io/badge/LeetCode-0F1730?style=for-the-badge&logo=leetcode&logoColor=60A5FA" alt="LeetCode"/></a>
+  <a href="mailto:soumyajitjalua@gmail.com"><img src="https://img.shields.io/badge/Email-0F1730?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email"/></a>
 </p>
 
 <img src="./assets/highlights.svg" width="100%" alt="2 patents granted (India, UK) · Scopus paper at ICDAI 2026 · Best Paper Award · IIT JAM 2023 AIR 2741"/>
@@ -36,12 +36,12 @@
 <img src="./assets/toolkit.svg" width="100%" alt="Toolkit: Python, PyTorch, TensorFlow, LangChain, LangGraph, Hugging Face, FastAPI, Docker, AWS, PostgreSQL, MongoDB, React and more"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=soumyajitjalua1&show_icons=true&hide_title=false&custom_title=GitHub%20Stats&bg_color=0A0F1F&title_color=22D3EE&icon_color=818CF8&text_color=CBD5E1&border_color=1E2A47&border_radius=18" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyajitjalua1&layout=compact&langs_count=8&bg_color=0A0F1F&title_color=22D3EE&text_color=CBD5E1&border_color=1E2A47&border_radius=18" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=soumyajitjalua1&show_icons=true&hide_title=false&custom_title=GitHub%20Stats&bg_color=0A0F1F&title_color=F1F5F9&icon_color=60A5FA&text_color=CBD5E1&border_color=1E2A47&border_radius=18" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyajitjalua1&layout=compact&langs_count=8&bg_color=0A0F1F&title_color=F1F5F9&text_color=CBD5E1&border_color=1E2A47&border_radius=18" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=soumyajitjalua1&background=0A0F1F&border=1E2A47&stroke=1E2A47&ring=818CF8&fire=E879F9&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&border_radius=18" width="70%" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=soumyajitjalua1&background=0A0F1F&border=1E2A47&stroke=1E2A47&ring=60A5FA&fire=60A5FA&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&border_radius=18" width="70%" alt="Contribution streak"/>
 </p>
 
 <p align="center">
@@ -54,5 +54,5 @@
 <a href="mailto:soumyajitjalua@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build reliable AI together"/></a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=soumyajitjalua1&style=flat-square&color=818CF8&label=profile%20views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=soumyajitjalua1&style=flat-square&color=60A5FA&label=profile%20views" alt="Profile views"/>
 </p>
